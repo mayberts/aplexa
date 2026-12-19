@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="aplexa logo: a play button with sound waves" width="160">
+</p>
+
 # aplexa
 
 A self-hosted custom Alexa skill that lets you control music on your own
