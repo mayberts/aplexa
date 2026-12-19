@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>aplexa</title>
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#2a2f5c"/>
+      <stop offset="1" stop-color="#0c0e22"/>
+    </radialGradient>
+    <linearGradient id="fg" x1="120" y1="140" x2="400" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(256 256) scale(0.9) translate(-270 -256)">
+  <!-- play triangle -->
+  <path d="M150 168 L150 344 L262 256 Z" fill="url(#fg)" stroke="url(#fg)" stroke-width="36" stroke-linejoin="round"/>
+  <!-- sound waves -->
+  <g fill="none" stroke="url(#fg)" stroke-width="26" stroke-linecap="round">
+    <path d="M300 214 A60 60 0 0 1 300 298"/>
+    <path d="M330 176 A110 110 0 0 1 330 336" opacity="0.8"/>
+    <path d="M360 138 A160 160 0 0 1 360 374" opacity="0.6"/>
+  </g>
+  </g>
+</svg>

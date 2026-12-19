@@ -5,6 +5,8 @@
         "en-US": {
           "name": "Plex",
           "summary": "Play music from your personal Plex library by voice.",
+          "smallIconUri": "file://assets/images/en-US_smallIconUri.png",
+          "largeIconUri": "file://assets/images/en-US_largeIconUri.png",
           "description": "Search and control playback of music from your own Plex Media Server. Say things like 'play Thriller', 'play some jazz', or 'play the album Random Access Memories'. Supports pause, resume, next, previous, shuffle, and loop.",
           "examplePhrases": [
             "Alexa, ask plex player to play Thriller",
