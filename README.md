@@ -135,6 +135,21 @@ enable it on your own Echo devices, including the Show 15.
    persists playback state in a named Docker volume. Check it came up
    healthy with `docker compose ps` or `curl http://localhost:3000/healthz`.
 
+   > **Health check:** the image has a Docker health check that fetches
+   > `/healthz` every 30 seconds, so Unraid, Portainer and `docker ps`
+   > show the container as healthy or unhealthy (allow about a minute
+   > after it starts). It checks `127.0.0.1` on the configured `PORT`
+   > using Node, not `localhost` with `wget`: in Alpine, `localhost` can
+   > resolve to the IPv6 address `::1`, which fails in containers without
+   > IPv6 (common on Unraid) and made older images show as unhealthy even
+   > though the skill was working. If it still shows unhealthy, see why
+   > with:
+   > ```
+   > docker inspect --format '{{json .State.Health}}' aplexa
+   > ```
+   > Each check also appears in the container log as
+   > `GET /healthz -> 200`.
+
    > The GitHub Container Registry package is private by default if the
    > repo is private. Either make the package public (its GitHub page →
    > Package settings → Change visibility), or `docker login ghcr.io` with
