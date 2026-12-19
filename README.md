@@ -164,6 +164,10 @@ enable it on your own Echo devices, including the Show 15.
    either by pasting in the manifest/interaction model from
    `skill-package/` manually, or by running `ask deploy` from the repo
    root (after `ask configure`) to push `skill-package/` for you.
+   `ask deploy` also uploads the skill icon from
+   `skill-package/assets/images/` (108×108 and 512×512 PNGs, rendered
+   from `assets/logo.svg`). If you set the skill up by hand instead,
+   upload those two files under **Distribution → Skill Preview**.
 5. In the console's **Test** tab, enable testing in **Development**.
    Skills enabled for development on your Amazon account are automatically
    available on all Echo devices registered to that account, including
