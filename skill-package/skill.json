@@ -3,15 +3,15 @@
     "publishingInformation": {
       "locales": {
         "en-US": {
-          "name": "Plex",
-          "summary": "Play music from your personal Plex library by voice.",
+          "name": "aplexa",
+          "summary": "Play and shuffle music from your own Plex server by voice.",
           "smallIconUri": "file://assets/images/en-US_smallIconUri.png",
           "largeIconUri": "file://assets/images/en-US_largeIconUri.png",
-          "description": "Search and control playback of music from your own Plex Media Server. Say things like 'play Thriller', 'play some jazz', or 'play the album Random Access Memories'. Supports pause, resume, next, previous, shuffle, and loop.",
+          "description": "aplexa streams music from your own self-hosted Plex Media Server to your Echo. Ask for a song, album, artist or playlist by name, for example 'play Thriller', 'play the album Random Access Memories' or 'play my playlist Kate's Favourites'. Say 'shuffle' instead of 'play' to hear it in random order. While music plays you can pause, resume, skip to the next or previous song, turn shuffle or loop on and off, and ask what's playing. On an Echo Show the screen shows the artwork, artist and album, and the on-screen buttons control playback.",
           "examplePhrases": [
             "Alexa, ask plex player to play Thriller",
-            "Alexa, tell plex player to play some jazz",
-            "Alexa, ask plex player to pause"
+            "Alexa, ask plex player to shuffle Kate's Favourites",
+            "Alexa, ask plex player what's playing"
           ],
           "keywords": ["plex", "music", "media server", "jukebox"]
         }
